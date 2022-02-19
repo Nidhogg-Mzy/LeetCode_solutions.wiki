@@ -11,3 +11,4 @@
 * [模拟](https://github.com/Nidhogg-Mzy/LeetCode_solutions/wiki/Simulate)
 * [双指针](https://github.com/Nidhogg-Mzy/LeetCode_solutions/wiki/Dual_Pivot)
 
+* [约瑟夫环](https://github.com/Nidhogg-Mzy/LeetCode_solutions/wiki/Josephus_problem)
